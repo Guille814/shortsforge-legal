@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · ShortsForge</title>
+  <meta name="description" content="Política de privacidad de ShortsForge: qué datos de YouTube usa, dónde se guardan y cómo revocar el acceso.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Política de privacidad</h1>
+  <p class="meta">ShortsForge · Última actualización: 26 de noviembre de 2026</p>
+
+  <p>ShortsForge es una herramienta personal de escritorio que se ejecuta en el ordenador de su propietario y publica
+  YouTube Shorts originales en el canal de ese propietario. Esta política explica qué datos usa, para qué, dónde se
+  guardan y cómo puedes revocar el acceso.</p>
+
+  <h2>1. Servicios de la API de YouTube</h2>
+  <p>ShortsForge usa los <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">Servicios de la API de YouTube</a>.
+  Al usarlo aceptas los <a href="https://www.youtube.com/t/terms">Términos de Servicio de YouTube</a>. El tratamiento
+  de datos por parte de Google se rige por la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
+
+  <h2>2. Datos a los que accede</h2>
+  <p>Con tu autorización OAuth, ShortsForge accede únicamente a:</p>
+  <ul>
+    <li><strong>Datos de tu canal</strong>: nombre, identificador y lista de tus vídeos (<code>youtube.readonly</code>).</li>
+    <li><strong>Subida de vídeos</strong>: sube vídeos y miniaturas creados por la herramienta a tu canal y fija su hora de publicación (<code>youtube.upload</code>).</li>
+    <li><strong>Estadísticas de tu canal</strong>: visualizaciones, retención, me gusta, comentarios, suscriptores ganados, horarios y países de la audiencia en datos agregados (<code>yt-analytics.readonly</code>).</li>
+    <li><strong>Datos públicos de YouTube</strong>: títulos, descripciones y estadísticas públicas de Shorts en tendencia, para analizar formatos.</li>
+  </ul>
+  <p>ShortsForge <strong>no</strong> accede a tu correo, contactos, contraseñas, información de pago ni a datos de otras cuentas de Google.</p>
+
+  <h2>3. Para qué los usa</h2>
+  <ul>
+    <li>Publicar en tu canal los vídeos que has aprobado (o que el modo automático ha aprobado si tú lo activas).</li>
+    <li>Medir cómo rinden tus vídeos y elegir mejores temas, formatos y horas de publicación.</li>
+    <li>Entender qué formatos funcionan en Shorts públicos para inspirar guiones originales. Nunca se copia ni se vuelve a subir contenido ajeno.</li>
+  </ul>
+
+  <h2>4. Dónde se guardan</h2>
+  <p>Todos los datos se guardan <strong>solo en el ordenador del propietario</strong> (una base de datos SQLite local y
+  el token OAuth en una carpeta local). ShortsForge no tiene servidores propios y el desarrollador no recibe ninguna
+  copia de tus datos.</p>
+  <ul>
+    <li>Los datos públicos de vídeos de terceros obtenidos de la API se actualizan o eliminan en un máximo de <strong>30 días</strong>.</li>
+    <li>Los datos de tu propio canal se conservan hasta que los borras (basta con eliminar la carpeta <code>data/</code> de la herramienta).</li>
+  </ul>
+
+  <h2>5. Con quién se comparten</h2>
+  <p>No se venden, alquilan ni comparten datos con terceros con fines publicitarios ni de ningún otro tipo. La única
+  excepción técnica: si el propietario activa la API de Google Gemini para generar texto o imágenes, los guiones,
+  las indicaciones visuales y, para el análisis, estadísticas agregadas del canal se envían a Google para procesar la
+  petición, bajo los <a href="https://ai.google.dev/gemini-api/terms">términos de la API de Gemini</a>. Por defecto,
+  la generación de texto se hace con un modelo local que no envía nada fuera del ordenador.</p>
+
+  <h2>6. Uso limitado</h2>
+  <p>El uso y la transferencia de la información recibida de las APIs de Google cumplen la
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los Servicios de API de Google</a>,
+  incluidos los requisitos de uso limitado.</p>
+
+  <h2>7. Cookies</h2>
+  <p>ShortsForge no usa cookies ni rastreadores. Esta página web tampoco.</p>
+
+  <h2>8. Cómo revocar el acceso y borrar los datos</h2>
+  <ul>
+    <li>Revoca el acceso de ShortsForge a tu cuenta en cualquier momento desde la
+      <a href="https://security.google.com/settings/security/permissions">página de permisos de seguridad de Google</a>.</li>
+    <li>Borra todos los datos guardados eliminando las carpetas <code>data/</code> y <code>secrets/</code> de la herramienta en tu ordenador.</li>
+  </ul>
+
+  <h2>9. Cambios y contacto</h2>
+  <p>Si esta política cambia, se actualizará esta página con una nueva fecha. Para cualquier duda,
+  <a href="https://github.com/Guille814/shortsforge-legal/issues">abre un issue en GitHub</a>.</p>
+
+  <hr>
+
+  <section id="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="meta">ShortsForge · Last updated: November 26, 2026</p>
+
+    <p>ShortsForge is a personal desktop tool that runs on its owner's computer and publishes original YouTube Shorts to
+    that owner's channel.</p>
+
+    <h2>YouTube API Services</h2>
+    <p>ShortsForge uses the <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">YouTube API Services</a>.
+    By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h2>Data accessed and why</h2>
+    <ul>
+      <li><strong>Your channel's basic data and video list</strong> (<code>youtube.readonly</code>), to manage your uploads.</li>
+      <li><strong>Video and thumbnail upload</strong> (<code>youtube.upload</code>), to publish videos you approved, with a scheduled time.</li>
+      <li><strong>Your channel analytics</strong> in aggregate (<code>yt-analytics.readonly</code>), to improve topics, formats and posting times.</li>
+      <li><strong>Public YouTube data</strong> on trending Shorts, to study formats. Third-party content is never copied or re-uploaded.</li>
+    </ul>
+
+    <h2>Storage, retention and sharing</h2>
+    <p>All data is stored <strong>only on the owner's computer</strong>; ShortsForge has no servers and the developer
+    receives no copy. Public third-party data from the API is refreshed or deleted within <strong>30 days</strong>.
+    Data is never sold or shared. If the owner enables the Google Gemini API, scripts, visual prompts and aggregated
+    channel statistics may be sent to Google to process those requests under the
+    <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>. No cookies or trackers are used.</p>
+
+    <h2>Limited Use</h2>
+    <p>ShortsForge's use and transfer of information received from Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+    including the Limited Use requirements.</p>
+
+    <h2>Revoking access and deleting data</h2>
+    <p>Revoke access at any time on the <a href="https://security.google.com/settings/security/permissions">Google security
+    settings page</a>, and delete all stored data by removing the tool's <code>data/</code> and <code>secrets/</code> folders.</p>
+
+    <h2>Contact</h2>
+    <p><a href="https://github.com/Guille814/shortsforge-legal/issues">Open an issue on GitHub</a>.</p>
+  </section>
+
+  <footer><a href="index.html">← ShortsForge</a></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShortsForge</title>
+  <meta name="description" content="ShortsForge: herramienta personal para crear y publicar YouTube Shorts originales en español en el canal de su propietario.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>ShortsForge</h1>
+  <p class="lead">Herramienta personal de escritorio para crear y publicar YouTube Shorts originales en español.</p>
+
+  <div class="card">
+    <p><strong>Qué hace.</strong> ShortsForge se ejecuta en el ordenador de su propietario. Analiza tendencias públicas
+    de YouTube Shorts para entender qué formatos funcionan (estructura, gancho, ritmo, tema), escribe guiones
+    <strong>originales</strong>, genera la voz, las imágenes y el montaje, y sube los vídeos resultantes al canal de
+    YouTube de su propietario con la hora de publicación programada. Después consulta las estadísticas de esos
+    vídeos para mejorar los siguientes.</p>
+    <p><strong>Qué no hace.</strong> No vuelve a subir ni copia vídeos de otras personas. No gestiona canales de terceros.
+    No vende ni comparte datos.</p>
+  </div>
+
+  <h2>Uso de las APIs de Google</h2>
+  <p>ShortsForge utiliza los <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">Servicios de la API de YouTube</a>
+  (YouTube Data API v3 y YouTube Analytics API) con autorización OAuth del propietario del canal, solo para:</p>
+  <ul>
+    <li>subir vídeos y miniaturas al canal del propietario (<code>youtube.upload</code>);</li>
+    <li>leer la información básica del canal y de sus vídeos (<code>youtube.readonly</code>);</li>
+    <li>leer las estadísticas del canal: visualizaciones, retención, horarios y países de la audiencia (<code>yt-analytics.readonly</code>).</li>
+  </ul>
+  <p>Al usar ShortsForge aceptas los <a href="https://www.youtube.com/t/terms">Términos de Servicio de YouTube</a>.
+  Consulta también la <a href="privacy.html">Política de privacidad</a>.</p>
+
+  <hr>
+
+  <h2 lang="en">English</h2>
+  <p lang="en">ShortsForge is a personal desktop tool that runs on its owner's computer. It studies public YouTube Shorts
+  trends, writes <strong>original</strong> Spanish-language scripts, renders the videos and uploads them, scheduled,
+  to the owner's own YouTube channel, then reads that channel's analytics to improve future videos. It never re-uploads
+  third-party content and does not sell or share data. It uses the YouTube API Services; by using it you agree to the
+  <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See the <a href="privacy.html#en">Privacy Policy</a>.</p>
+
+  <footer>
+    Contacto / Contact: <a href="https://github.com/Guille814/shortsforge-legal/issues">abre un issue en GitHub</a> ·
+    <a href="privacy.html">Política de privacidad / Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>
